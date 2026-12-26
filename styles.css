@@ -1,2 +1,19 @@
 
-/* Your CSS Code here. */
+/* Your CSS Code here. */div{
+        padding-top: 1%;
+        margin: 30px;
+        font-size:x-larger; 
+       
+    }
+    h1 {
+        margin-left: 80px;
+        margin-right: 300px;
+        background-color: yellowgreen;
+    }
+    #submit{
+        
+        margin-left:200px; 
+        font-size: larger;
+        border-radius: 5px;
+        background-color: yellowgreen;
+    }
